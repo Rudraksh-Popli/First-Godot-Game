@@ -19,10 +19,6 @@ config/icon="res://icon.svg"
 
 buses/default_bus_layout="uid://dhgcsx13geh8s"
 
-[autoload]
-
-Music="*uid://d2p5iwthtitxx"
-
 [display]
 
 window/stretch/mode="canvas_items"
