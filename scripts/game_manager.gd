@@ -11,5 +11,5 @@ func add_point():
 func check_win():
 	if (score >= 5):
 		power_up.play()
-		score_label.text = "YOU WON!"
+		score_label.text = "YOU WON!!!"
 		Engine.time_scale = 0
