@@ -13,7 +13,7 @@ one_shot = true
 
 [node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=1393628056]
 stream = ExtResource("2_l4ff3")
-bus = &"Music"
+bus = &"SFX"
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
